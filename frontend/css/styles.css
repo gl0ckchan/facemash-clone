@@ -1,0 +1,95 @@
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.head-div {
+    width: 100%;
+    height: 100px;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.head-div h1 {
+    text-align: center;
+    font-size: 2rem;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+    padding: 20px;
+}
+
+.photo-container {
+    width: 400px;
+    height: 400px;
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+}
+
+.photo-container:hover:not(.loading) {
+    transform: scale(1.05);
+    border-color: #007bff;
+}
+
+.photo {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
+}
+
+.refresh-btn {
+    margin-top: 30px;
+    padding: 12px 24px;
+    font-size: 16px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.refresh-btn:hover {
+    background: #0056b3;
+}
+
+.refresh-btn:disabled {
+    background: #6c757d;
+    cursor: not-allowed;
+}
+
+.loading {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.loading-text {
+    position: absolute;
+}
+
+.error-message {
+    color: #dc3545;
+    margin-top: 10px;
+}
+
+p {
+    font-size: 32px; 
+    text-align: center;
+}

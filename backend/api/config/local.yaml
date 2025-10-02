@@ -1,0 +1,15 @@
+env: "local" # local, dev, prod
+
+postgres_crud:
+  address: "http://192.168.56.10:3534"
+
+pictures_server:
+  address: "http://192.168.56.10:80"
+  folder: "/images/"
+
+http_server: 
+  address: "0.0.0.0:6969"
+  timeout: 4s
+  idle_timeout: 60s
+  user: "myuser"
+  password: "mypass"
